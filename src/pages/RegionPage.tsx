@@ -7,6 +7,17 @@ import { SEO } from '@/components/common/SEO';
 import { ScrollProgress } from '@/components/common/ScrollProgress';
 import { supabase } from '@/integrations/supabase/client';
 import NotFound from './NotFound';
+import AostaSunFinder from '@/components/sections/aosta/AostaSunFinder';
+import AostaAltitudeSlider from '@/components/sections/aosta/AostaAltitudeSlider';
+import AostaBilingual from '@/components/sections/aosta/AostaBilingual';
+import AostaAutonomy from '@/components/sections/aosta/AostaAutonomy';
+import AostaAlpage from '@/components/sections/aosta/AostaAlpage';
+import AostaSeasonClock from '@/components/sections/aosta/AostaSeasonClock';
+import AostaDoorstep from '@/components/sections/aosta/AostaDoorstep';
+import AostaHealthcare from '@/components/sections/aosta/AostaHealthcare';
+import AostaCostEstimator from '@/components/sections/aosta/AostaCostEstimator';
+import AostaProsCons from '@/components/sections/aosta/AostaProsCons';
+import AostaTable from '@/components/sections/aosta/AostaTable';
 import { EmailCapture } from '@/components/sections/EmailCapture';
 
 import { 
@@ -19,7 +30,6 @@ import {
 } from '@/components/ui/breadcrumb';
 import { Map } from 'lucide-react';
 import { HeroParallax } from '@/components/sections/HeroParallax';
-import { EditorialIntro } from '@/components/sections/EditorialIntro';
 import { InteractiveMap } from '@/components/sections/InteractiveMap';
 import { WineQuiz } from '@/components/sections/WineQuiz';
 import { CostCalculator } from '@/components/sections/CostCalculator';
@@ -39,6 +49,7 @@ import { ClimateSnapshot } from '@/components/sections/ClimateSnapshot';
 import { MosquitoWarning } from '@/components/sections/MosquitoWarning';
 import { CollaboratorFeature } from '@/components/sections/CollaboratorFeature';
 import { BookCTA } from '@/components/sections/BookCTA';
+import { ItalianBookCTA } from '@/components/sections/ItalianBookCTA';
 import { RetirementBlueprintCTA } from '@/components/sections/RetirementBlueprintCTA';
 import { SevenPercentCTA } from '@/components/sections/SevenPercentCTA';
 import { SevenPercentExplainer } from '@/components/sections/SevenPercentExplainer';
@@ -408,13 +419,6 @@ export default function RegionPage() {
         cinematic={region === 'calabria'}
       />
 
-      <EditorialIntro
-        headline={regionData.region.intro.headline}
-        byline={regionData.region.intro.byline}
-        paragraphs={regionData.region.intro.paragraphs}
-        portrait={regionData.region.intro.portrait}
-        signature={regionData.region.intro.signature}
-      />
 
       <EmailCapture campaign={region || 'home'} />
 
@@ -454,6 +458,14 @@ export default function RegionPage() {
       )}
 
       {region === 'lombardia' && <MosquitoWarning />}
+
+      {region === 'valle-daosta' && (
+        <>
+          <AostaSunFinder />
+          <AostaAltitudeSlider />
+          <AostaBilingual />
+        </>
+      )}
 
       <TownsFeatured towns={regionData.towns.featured} region={regionData.region.title} featuredNote={(regionData.towns as { featuredNote?: string }).featuredNote} />
       
@@ -503,6 +515,15 @@ export default function RegionPage() {
         </>
       )}
 
+      {region === 'valle-daosta' && (
+        <>
+          <AostaDoorstep />
+          <AostaAutonomy />
+          <AostaAlpage />
+          <AostaSeasonClock />
+        </>
+      )}
+
       {region === 'puglia' && <PugliaCoastSelector />}
 
       {region === 'calabria' && (
@@ -520,7 +541,7 @@ export default function RegionPage() {
 
       {config.show7PercentCTA && <SevenPercentCTA region={region} displayName={regionName} />}
 
-      {region !== 'umbria' && region !== 'veneto' && <HighlightsShowcase highlights={regionData.highlights} />}
+      {region === 'valle-daosta' ? <AostaTable highlights={regionData.highlights as any} /> : region !== 'umbria' && region !== 'veneto' && <HighlightsShowcase highlights={regionData.highlights} />}
 
       {region === 'liguria' && <LiguriaPantry />}
 
@@ -588,6 +609,8 @@ export default function RegionPage() {
         <TrentinoHealthcareInfrastructure />
       ) : region === 'liguria' ? (
         <LiguriaHealthcareInfrastructure />
+      ) : region === 'valle-daosta' ? (
+        <AostaHealthcare />
       ) : (
 
           <HealthcareInfrastructure
@@ -620,14 +643,16 @@ export default function RegionPage() {
         <RetirementBlueprintCTA region={region} displayName={regionName} variant="consultation" />
       )}
 
-      <CostCalculator 
+      {region === 'valle-daosta' ? <AostaCostEstimator /> : <CostCalculator 
         townPresets={regionData.costOfLiving.townPresets} 
         lifestyles={regionData.costOfLiving.lifestyles}
         intro={regionData.costOfLiving.intro}
         notes={regionData.costOfLiving.notes}
-      />
+      />}
 
-      <ProsConsInteractive prosCons={regionData.prosCons} />
+      {config.showItalianBookCTA !== false && <ItalianBookCTA region={region} displayName={regionName} />}
+
+      {region === 'valle-daosta' ? <AostaProsCons finalTake={regionData.prosCons?.finalTake} /> : <ProsConsInteractive prosCons={regionData.prosCons} />}
 
       {region === 'calabria' && <CalabriaRealityCheck />}
 

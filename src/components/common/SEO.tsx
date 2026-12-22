@@ -28,6 +28,7 @@ export function SEO({
   robots,
 }: SEOProps) {
   const blocks = structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [];
+  const ogImageType = ogImage?.toLowerCase().includes('.png') ? 'image/png' : 'image/jpeg';
   return (
     <Helmet>
       <title>{title}</title>
@@ -42,8 +43,11 @@ export function SEO({
       <meta property="og:type" content={ogType} />
       <meta property="og:site_name" content="Veni. Vidi. Vici." />
       {ogImage && <meta property="og:image" content={ogImage} />}
+      {ogImage && <meta property="og:image:secure_url" content={ogImage} />}
+      {ogImage && <meta property="og:image:type" content={ogImageType} />}
       {ogImage && <meta property="og:image:width" content="1200" />}
       {ogImage && <meta property="og:image:height" content="630" />}
+      {ogImage && <meta property="og:image:alt" content={ogTitle || title} />}
 
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />
@@ -51,6 +55,7 @@ export function SEO({
       <meta name="twitter:title" content={ogTitle || title} />
       <meta name="twitter:description" content={ogDescription || description} />
       {ogImage && <meta name="twitter:image" content={ogImage} />}
+      {ogImage && <meta name="twitter:image:alt" content={ogTitle || title} />}
 
       {/* Structured Data */}
       {blocks.map((block, i) => (

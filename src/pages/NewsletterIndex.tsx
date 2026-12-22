@@ -86,7 +86,7 @@ const ALL_REGIONS: Array<{ slug: string; title: string; area: string }> = [
   { slug: 'toscana', title: 'Toscana', area: 'centre' },
   { slug: 'emilia-romagna', title: 'Emilia-Romagna', area: 'north' },
   { slug: 'campania', title: 'Campania', area: 'south' },
-  { slug: 'valle-d-aosta', title: "Valle d'Aosta", area: 'north' },
+  { slug: 'valle-daosta', title: "Valle d'Aosta", area: 'north' },
 ];
 
 const GROUPS = [
