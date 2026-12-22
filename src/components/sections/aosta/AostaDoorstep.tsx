@@ -48,7 +48,7 @@ export default function AostaDoorstep() {
                       style={{ offsetPath: `path('${dPath}')` } as React.CSSProperties} />
                   )}
                   <g onClick={() => setI(k)} className="cursor-pointer" role="button" aria-label={r.place}>
-                    <motion.circle cx={p.x} cy={p.y} r={active ? 20 : 15} animate={{ r: active ? 20 : 15 }}
+                    <motion.circle cx={p.x} cy={p.y} r={active ? 20 : 15} initial={{ r: active ? 20 : 15 }} animate={{ r: active ? 20 : 15 }}
                       fill={active ? 'hsl(var(--primary))' : 'hsl(var(--background))'} stroke="hsl(var(--primary))" strokeWidth="2" />
                     <text x={p.x} y={p.y + 5} textAnchor="middle" fontSize="14">{p.flag}</text>
                     <text x={p.x} y={p.y + 36} textAnchor="middle" fontSize="12" fontWeight="600" className="fill-foreground">{r.place.replace(/ \(.*\)/, '')}</text>
@@ -56,7 +56,7 @@ export default function AostaDoorstep() {
                 </g>
               );
             })}
-            <motion.circle cx={AOSTA.x} cy={AOSTA.y} r="26" fill="hsl(var(--primary) / 0.15)" animate={{ r: [22, 32, 22] }} transition={{ duration: 2.5, repeat: Infinity }} />
+            <motion.circle cx={AOSTA.x} cy={AOSTA.y} r="26" fill="hsl(var(--primary) / 0.15)" initial={{ r: 26 }} animate={{ r: [22, 32, 22] }} transition={{ duration: 2.5, repeat: Infinity }} />
             <circle cx={AOSTA.x} cy={AOSTA.y} r="11" fill="hsl(var(--foreground))" />
             <text x={AOSTA.x} y={AOSTA.y + 30} textAnchor="middle" fontSize="13" fontWeight="700" className="fill-foreground">Aosta</text>
           </svg>

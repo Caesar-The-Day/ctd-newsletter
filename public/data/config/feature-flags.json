@@ -86,5 +86,16 @@
     "showRetirementBlueprintCTA": true,
     "enableAmbientAudio": true,
     "enableSeasonalParticles": true
+  },
+  "valle-daosta": {
+    "showWineQuiz": false,
+    "showBeerFeature": false,
+    "show7PercentCTA": false,
+    "showCollaborator": false,
+    "showBookCTA": true,
+    "showItalianBookCTA": true,
+    "showRetirementBlueprintCTA": true,
+    "enableAmbientAudio": true,
+    "enableSeasonalParticles": true
   }
 }

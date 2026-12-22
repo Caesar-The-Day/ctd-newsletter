@@ -1,0 +1,116 @@
+{
+  "aosta-featured": {
+    "town": "Aosta",
+    "file": "/images/valle-daosta/aosta-featured.jpg",
+    "credit": "Photo: Tiia Monto / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "Wikimedia Commons"
+  },
+  "courmayeur-featured": {
+    "town": "Courmayeur",
+    "file": "/images/valle-daosta/courmayeur-featured.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "cogne-featured": {
+    "town": "Cogne",
+    "file": "/images/valle-daosta/cogne-featured.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "morgex": {
+    "town": "Morgex",
+    "file": "/images/valle-daosta/morgex.jpg",
+    "credit": "Photo: Wolfgang Sauber / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "Wikimedia Commons"
+  },
+  "gressoney-saint-jean": {
+    "town": "Gressoney-Saint-Jean",
+    "file": "/images/valle-daosta/gressoney-saint-jean.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "saint-vincent": {
+    "town": "Saint-Vincent",
+    "file": "/images/valle-daosta/saint-vincent.jpg",
+    "credit": "Photo: Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "Wikimedia Commons"
+  },
+  "bard": {
+    "town": "Bard",
+    "file": "/images/valle-daosta/bard.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "la-thuile": {
+    "town": "La Thuile",
+    "file": "/images/valle-daosta/la-thuile.jpg",
+    "credit": "Photo: DimiTalen / Wikimedia Commons (CC0)",
+    "source": "Wikimedia Commons"
+  },
+  "donnas": {
+    "town": "Donnas",
+    "file": "/images/valle-daosta/donnas.jpg",
+    "credit": "Photo: F Ceragioli, Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "Wikimedia Commons"
+  },
+  "valtournenche": {
+    "town": "Valtournenche",
+    "file": "/images/valle-daosta/valtournenche.jpg",
+    "credit": "Photo: Guillaume Baviere / Wikimedia Commons (CC BY 2.0)",
+    "source": "Wikimedia Commons"
+  },
+  "arvier": {
+    "town": "Arvier",
+    "file": "/images/valle-daosta/arvier.jpg",
+    "credit": "Photo: Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "Wikimedia Commons"
+  },
+  "brusson": {
+    "town": "Brusson",
+    "file": "/images/valle-daosta/brusson.jpg",
+    "credit": "Photo: Ypetrachenko / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "Wikimedia Commons"
+  },
+  "ch-tillon": {
+    "town": "Châtillon",
+    "file": "/images/valle-daosta/ch-tillon.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "etroubles": {
+    "town": "Etroubles",
+    "file": "/images/valle-daosta/etroubles.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "gressan": {
+    "town": "Gressan",
+    "file": "/images/valle-daosta/gressan.jpg",
+    "credit": "Photo: Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "Wikimedia Commons"
+  },
+  "seasonal-winter": {
+    "file": "/images/valle-daosta/seasonal-backgrounds/winter-landscape.jpg",
+    "derivedFrom": "/images/valle-daosta/la-thuile.jpg",
+    "credit": "Photo: DimiTalen / Wikimedia Commons (CC0)",
+    "source": "Wikimedia Commons"
+  },
+  "seasonal-spring": {
+    "file": "/images/valle-daosta/seasonal-backgrounds/spring-landscape.jpg",
+    "derivedFrom": "/images/valle-daosta/cogne-featured.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "seasonal-summer": {
+    "file": "/images/valle-daosta/seasonal-backgrounds/summer-landscape.jpg",
+    "derivedFrom": "/images/valle-daosta/gressoney-saint-jean.jpg",
+    "credit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "Wikimedia Commons"
+  },
+  "seasonal-autumn": {
+    "file": "/images/valle-daosta/seasonal-backgrounds/autumn-landscape.jpg",
+    "derivedFrom": "/images/valle-daosta/valtournenche.jpg",
+    "credit": "Photo: Guillaume Baviere / Wikimedia Commons (CC BY 2.0)",
+    "source": "Wikimedia Commons"
+  }
+}

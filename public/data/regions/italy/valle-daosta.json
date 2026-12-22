@@ -1,0 +1,1923 @@
+{
+  "wine": {
+    "quiz": {
+      "profiles": [
+        {
+          "id": "alpine-purist",
+          "label": "The Alpine Purist",
+          "result": {
+            "name": "Blanc de Morgex et de la Salle",
+            "note": "You appreciate clarity, precision, and the refreshing chill of the mountains. This wine, grown at the very limits of viticulture, offers a sharp, mineral profile that matches your love for high-altitude serenity.",
+            "image": ""
+          }
+        },
+        {
+          "id": "cozy-traditionalist",
+          "label": "The Cozy Traditionalist",
+          "result": {
+            "name": "Torrette",
+            "note": "You value warmth, community, and the simple joys of a crackling fire. Torrette is the ultimate companion for a hearty meal and a long evening of conversation in a stone chalet.",
+            "image": ""
+          }
+        }
+      ]
+    }
+  },
+  "towns": {
+    "grid": [
+      {
+        "id": "morgex",
+        "name": "Morgex",
+        "blurb": "Home to Europe's highest vineyards, this sunny village is perfect for those who want proximity to Courmayeur without the price tag.",
+        "photo": "/images/valle-daosta/morgex.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Morgex%20Italy/@45.7508,7.0387,13z",
+        "bestFor": "Wine Lovers",
+        "photoCredit": "Photo: Wolfgang Sauber / Wikimedia Commons (CC BY-SA 3.0)",
+        "fullDescription": "Morgex is a quiet, sun-drenched town famous for its Prié Blanc grapes. It offers excellent hiking and a friendly, local community that stays active year-round.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "gressoney-saint-jean",
+        "name": "Gressoney-Saint-Jean",
+        "blurb": "A fairy-tale village featuring unique Walser architecture and the majestic Savoia Castle.",
+        "photo": "/images/valle-daosta/gressoney-saint-jean.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Gressoney-Saint-Jean%20Italy/@45.7777,7.8248,13z",
+        "bestFor": "Architecture & History",
+        "photoCredit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+        "fullDescription": "Ideal for those fascinated by Germanic-Italian fusion culture, this town offers stunning views of Monte Rosa and a sophisticated atmosphere.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "saint-vincent",
+        "name": "Saint-Vincent",
+        "blurb": "Known as the 'Riviera of the Alps' for its mild microclimate and famous casino.",
+        "photo": "/images/valle-daosta/saint-vincent.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Saint-Vincent%20Italy/@45.7507,7.6493,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+        "fullDescription": "Suits retirees looking for a slightly warmer climate within the valley and access to thermal spas and social entertainment.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "bard",
+        "name": "Bard",
+        "blurb": "Dominated by a massive fortress, this tiny medieval village is a dramatic place to live.",
+        "photo": "/images/valle-daosta/bard.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Bard%20Italy/@45.6083,7.7447,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+        "fullDescription": "Perfect for history buffs and those who don't mind living in a steep, vertical environment with rich cultural programming at the Fort.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "la-thuile",
+        "name": "La Thuile",
+        "blurb": "A rugged border town with a deep mining history and international ski connections to France.",
+        "photo": "/images/valle-daosta/la-thuile.jpg",
+        "mapUrl": "https://www.google.com/maps/search/La%20Thuile%20Italy/@45.7148,6.9497,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: DimiTalen / Wikimedia Commons (CC0)",
+        "fullDescription": "Best for adventurous retirees who want a wilder mountain feel and access to the Rutor glacier.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "donnas",
+        "name": "Donnas",
+        "blurb": "The region's wine gateway, featuring historic Roman roads and low-altitude convenience.",
+        "photo": "/images/valle-daosta/donnas.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Donnas%20Italy/@45.6033,7.7667,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: F Ceragioli, Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+        "fullDescription": "Suits those who want to be closer to Turin and the plains while still enjoying the Valdostan wine culture and stone architecture.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "valtournenche",
+        "name": "Valtournenche",
+        "blurb": "Authentic mountain living at the base of the Cervino (Matterhorn).",
+        "photo": "/images/valle-daosta/valtournenche.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Valtournenche%20Italy/@45.8789,7.6208,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Guillaume Baviere / Wikimedia Commons (CC BY 2.0)",
+        "fullDescription": "A more grounded alternative to the flashy Cervinia, offering year-round community and spectacular trekking.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "arvier",
+        "name": "Arvier",
+        "blurb": "A quiet village surrounded by terraced vineyards producing the rare Enfer d'Arvier red wine.",
+        "photo": "/images/valle-daosta/arvier.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Arvier%20Italy/@45.7028,7.1667,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+        "fullDescription": "Ideal for retirees seeking privacy and a traditional rural lifestyle in a highly scenic setting.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "brusson",
+        "name": "Brusson",
+        "blurb": "A family-friendly village in the Val d'Ayas known for its lake and sunny plateau.",
+        "photo": "/images/valle-daosta/brusson.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Brusson%20Italy/@45.7594,7.7303,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Ypetrachenko / Wikimedia Commons (CC BY-SA 3.0)",
+        "fullDescription": "Great for those seeking gentle terrain and plenty of sunshine in both summer and winter.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "ch-tillon",
+        "name": "Châtillon",
+        "blurb": "A major transport hub and commercial center with historic castles.",
+        "photo": "/images/valle-daosta/ch-tillon.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Ch%C3%A2tillon%20Italy/@45.75,7.6167,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+        "fullDescription": "Offers practical amenities and central location for exploring the entire region easily by car or bus.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "etroubles",
+        "name": "Etroubles",
+        "blurb": "An open-air museum village along the Via Francigena pilgrimage route.",
+        "photo": "/images/valle-daosta/etroubles.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Etroubles%20Italy/@45.8211,7.2306,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+        "fullDescription": "Perfect for art lovers and hikers who appreciate the quiet, pristine air of the Great St Bernard valley.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "gressan",
+        "name": "Gressan",
+        "blurb": "Suburban comfort just minutes from Aosta town center.",
+        "photo": "/images/valle-daosta/gressan.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Gressan%20Italy/@45.7194,7.2889,13z",
+        "bestFor": "",
+        "photoCredit": "Photo: Patafisik / Wikimedia Commons (CC BY-SA 3.0)",
+        "fullDescription": "Excellent for those who want the space of a house and garden while maintaining quick access to city services and the Pila ski lift.",
+        "eligible7Percent": false
+      }
+    ],
+    "featured": [
+      {
+        "id": "aosta",
+        "name": "Aosta",
+        "photo": "/images/valle-daosta/aosta-featured.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Aosta%20Italy/@45.7373,7.3201,13z",
+        "bestFor": "Culture & Urban Living",
+        "gallery": [],
+        "summary": "The 'Rome of the Alps,' offering a rare blend of ancient history and modern mountain convenience.",
+        "highlights": [
+          "Arch of Augustus",
+          "Teatro Romano",
+          "Cattedrale di Santa Maria Assunta"
+        ],
+        "photoCredit": "Photo: Tiia Monto / Wikimedia Commons (CC BY-SA 3.0)",
+        "fullDescription": "Living in Aosta means walking past a first-century Roman Arch every time you go for a caffè. As the regional capital, it provides the best healthcare, shopping, and administrative services, making it the most practical choice for year-round retirement. The town sits in a wide, sunny basin, shielding it from the harshest alpine winds. Despite its size, it remains intimately connected to nature, with the Pila cable car whisking you to high-altitude trails in under 20 minutes.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "courmayeur",
+        "name": "Courmayeur",
+        "photo": "/images/valle-daosta/courmayeur-featured.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Courmayeur%20Italy/@45.7877,6.9723,13z",
+        "bestFor": "Luxury & Active Outdoors",
+        "gallery": [],
+        "summary": "A sophisticated alpine village at the foot of Mont Blanc, where elegance meets extreme geography.",
+        "highlights": [
+          "Skyway Monte Bianco",
+          "Val Ferret trails",
+          "Terme di Pré-Saint-Didier (nearby)"
+        ],
+        "photoCredit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+        "fullDescription": "Courmayeur is the pinnacle of the Valdostan lifestyle, favored by the Milanese elite but retaining a rugged, mountaineering soul. Residents enjoy access to world-class skiing in winter and endless trekking through the Val Ferret in summer. The pedestrianized Via Roma is lined with high-end boutiques and cozy wine bars serving local Blanc de Morgex. While real estate here is the most expensive in the region, the views of the 'Dent del Gigante' are arguably the finest in the world.",
+        "eligible7Percent": false
+      },
+      {
+        "id": "cogne",
+        "name": "Cogne",
+        "photo": "/images/valle-daosta/cogne-featured.jpg",
+        "mapUrl": "https://www.google.com/maps/search/Cogne%20Italy/@45.6081,7.3556,13z",
+        "bestFor": "Nature & Tranquility",
+        "gallery": [],
+        "summary": "The gateway to Gran Paradiso, Italy's oldest national park, perfect for those seeking quiet majesty.",
+        "highlights": [
+          "Gran Paradiso National Park",
+          "Lillaz Waterfalls",
+          "Maison de Pignolet"
+        ],
+        "photoCredit": "Photo: Hagai Agmon-Snir / Wikimedia Commons (CC BY-SA 4.0)",
+        "fullDescription": "Cogne is widely considered the 'pearl' of the region, situated on a sprawling alpine meadow known as the Prati di Sant'Orso. It is a haven for cross-country skiers and nature lovers who prefer the sight of ibex and chamois to bustling crowds. The village is famous for its intricate handmade pillow lace ('tombolo') and its commitment to sustainable tourism. For a retiree seeking a deep connection to the earth and a slower, silent pace of life, Cogne has no equal.",
+        "eligible7Percent": false
+      }
+    ]
+  },
+  "where": {
+    "map": {
+      "zoom": 9,
+      "center": [
+        45.7389,
+        7.3134
+      ],
+      "markers": [
+        {
+          "id": "aosta",
+          "name": "Aosta",
+          "type": "anchor",
+          "blurb": "The 'Rome of the Alps,' offering a rare blend of ancient history and modern mountain convenience.",
+          "photo": "/images/valle-daosta/aosta-featured.jpg",
+          "coords": [
+            45.7373,
+            7.3201
+          ]
+        },
+        {
+          "id": "courmayeur",
+          "name": "Courmayeur",
+          "type": "anchor",
+          "blurb": "A sophisticated alpine village at the foot of Mont Blanc, where elegance meets extreme geography.",
+          "photo": "/images/valle-daosta/courmayeur-featured.jpg",
+          "coords": [
+            45.7877,
+            6.9723
+          ]
+        },
+        {
+          "id": "cogne",
+          "name": "Cogne",
+          "type": "anchor",
+          "blurb": "The gateway to Gran Paradiso, Italy's oldest national park, perfect for those seeking quiet majesty.",
+          "photo": "/images/valle-daosta/cogne-featured.jpg",
+          "coords": [
+            45.6081,
+            7.3556
+          ]
+        },
+        {
+          "id": "morgex",
+          "name": "Morgex",
+          "type": "secondary",
+          "blurb": "Home to Europe's highest vineyards, this sunny village is perfect for those who want proximity to Courmayeur without the price tag.",
+          "photo": "/images/valle-daosta/morgex.jpg",
+          "coords": [
+            45.7508,
+            7.0387
+          ]
+        },
+        {
+          "id": "gressoney-saint-jean",
+          "name": "Gressoney-Saint-Jean",
+          "type": "secondary",
+          "blurb": "A fairy-tale village featuring unique Walser architecture and the majestic Savoia Castle.",
+          "photo": "/images/valle-daosta/gressoney-saint-jean.jpg",
+          "coords": [
+            45.7777,
+            7.8248
+          ]
+        },
+        {
+          "id": "saint-vincent",
+          "name": "Saint-Vincent",
+          "type": "secondary",
+          "blurb": "Known as the 'Riviera of the Alps' for its mild microclimate and famous casino.",
+          "photo": "/images/valle-daosta/saint-vincent.jpg",
+          "coords": [
+            45.7507,
+            7.6493
+          ]
+        },
+        {
+          "id": "bard",
+          "name": "Bard",
+          "type": "secondary",
+          "blurb": "Dominated by a massive fortress, this tiny medieval village is a dramatic place to live.",
+          "photo": "/images/valle-daosta/bard.jpg",
+          "coords": [
+            45.6083,
+            7.7447
+          ]
+        },
+        {
+          "id": "la-thuile",
+          "name": "La Thuile",
+          "type": "secondary",
+          "blurb": "A rugged border town with a deep mining history and international ski connections to France.",
+          "photo": "/images/valle-daosta/la-thuile.jpg",
+          "coords": [
+            45.7148,
+            6.9497
+          ]
+        },
+        {
+          "id": "donnas",
+          "name": "Donnas",
+          "type": "secondary",
+          "blurb": "The region's wine gateway, featuring historic Roman roads and low-altitude convenience.",
+          "photo": "/images/valle-daosta/donnas.jpg",
+          "coords": [
+            45.6033,
+            7.7667
+          ]
+        },
+        {
+          "id": "valtournenche",
+          "name": "Valtournenche",
+          "type": "secondary",
+          "blurb": "Authentic mountain living at the base of the Cervino (Matterhorn).",
+          "photo": "/images/valle-daosta/valtournenche.jpg",
+          "coords": [
+            45.8789,
+            7.6208
+          ]
+        },
+        {
+          "id": "arvier",
+          "name": "Arvier",
+          "type": "secondary",
+          "blurb": "A quiet village surrounded by terraced vineyards producing the rare Enfer d'Arvier red wine.",
+          "photo": "/images/valle-daosta/arvier.jpg",
+          "coords": [
+            45.7028,
+            7.1667
+          ]
+        },
+        {
+          "id": "brusson",
+          "name": "Brusson",
+          "type": "secondary",
+          "blurb": "A family-friendly village in the Val d'Ayas known for its lake and sunny plateau.",
+          "photo": "/images/valle-daosta/brusson.jpg",
+          "coords": [
+            45.7594,
+            7.7303
+          ]
+        },
+        {
+          "id": "ch-tillon",
+          "name": "Châtillon",
+          "type": "secondary",
+          "blurb": "A major transport hub and commercial center with historic castles.",
+          "photo": "/images/valle-daosta/ch-tillon.jpg",
+          "coords": [
+            45.75,
+            7.6167
+          ]
+        },
+        {
+          "id": "etroubles",
+          "name": "Etroubles",
+          "type": "secondary",
+          "blurb": "An open-air museum village along the Via Francigena pilgrimage route.",
+          "photo": "/images/valle-daosta/etroubles.jpg",
+          "coords": [
+            45.8211,
+            7.2306
+          ]
+        },
+        {
+          "id": "gressan",
+          "name": "Gressan",
+          "type": "secondary",
+          "blurb": "Suburban comfort just minutes from Aosta town center.",
+          "photo": "/images/valle-daosta/gressan.jpg",
+          "coords": [
+            45.7194,
+            7.2889
+          ]
+        }
+      ],
+      "overlays": [
+        {
+          "id": "heritage",
+          "icon": "Landmark",
+          "name": "Heritage & Castles",
+          "features": [
+            {
+              "name": "Roman Theatre, Aosta",
+              "type": "heritage",
+              "coords": [
+                45.7372,
+                7.3218
+              ],
+              "website": "https://www.lovevda.it/en/database/8/roman-architecture/aosta/roman-theatre/736",
+              "description": "The 22-metre façade of Augusta Praetoria's theatre, in the middle of town. Valle d'Aosta has no UNESCO World Heritage site of its own; its heritage is Roman and medieval, and you walk past it to buy bread."
+            },
+            {
+              "name": "Porta Praetoria & Arch of Augustus",
+              "type": "heritage",
+              "coords": [
+                45.7369,
+                7.3235
+              ],
+              "website": "https://www.lovevda.it/en/database/8/roman-architecture/aosta/porta-praetoria/730",
+              "description": "The Roman east gate and the triumphal arch beyond it, still the way into the old town. Aosta's grid of streets is the Roman camp's."
+            },
+            {
+              "name": "Sant'Orso Collegiate Church & Cloister",
+              "type": "heritage",
+              "coords": [
+                45.7381,
+                7.3253
+              ],
+              "website": "https://www.lovevda.it/en/database/8/churches-and-sanctuaries/aosta/collegiate-church-and-cloister-of-sant-orso/720",
+              "description": "Romanesque cloister with carved capitals. Every 30–31 January the Fiera di Sant'Orso fills the streets with woodcarvers: the region's thousand-year-old craft fair."
+            },
+            {
+              "name": "Fort Bard",
+              "type": "heritage",
+              "coords": [
+                45.6083,
+                7.7442
+              ],
+              "website": "https://www.fortedibard.it/en/",
+              "description": "Nineteenth-century fortress guarding the valley mouth, now a museum and exhibition centre with a lift up the rock. The first thing you see driving in from Turin."
+            },
+            {
+              "name": "Fénis Castle",
+              "type": "heritage",
+              "coords": [
+                45.7365,
+                7.4935
+              ],
+              "website": "https://www.lovevda.it/en/database/8/castles-and-towers/fenis/fenis-castle/979",
+              "description": "The storybook castle: towers, double walls and a frescoed courtyard. One of roughly a hundred castles and towers in a region smaller than Rhode Island."
+            },
+            {
+              "name": "Issogne Castle",
+              "type": "heritage",
+              "coords": [
+                45.6547,
+                7.6885
+              ],
+              "website": "https://www.lovevda.it/it/banca-dati/3/localita/valle-d-aosta/issogne/396",
+              "description": "Renaissance residence with painted courtyard and the pomegranate fountain, a short walk across the Dora from Verrès castle."
+            },
+            {
+              "name": "Sarre Royal Castle",
+              "type": "heritage",
+              "coords": [
+                45.7187,
+                7.2589
+              ],
+              "website": "https://www.lovevda.it/en/database/8/castles-and-towers/sarre/sarre-royal-castle/1131",
+              "description": "Savoy hunting lodge whose great hall is lined with ibex horns: a reminder that Gran Paradiso started life as a royal hunting reserve."
+            },
+            {
+              "name": "Skyway Monte Bianco, Courmayeur",
+              "type": "heritage",
+              "coords": [
+                45.8432,
+                6.944
+              ],
+              "website": "https://www.montebianco.com/en",
+              "description": "Rotating cable car to Punta Helbronner at 3,466 m. Not heritage in the museum sense, but the region's signature view, and open to non-climbers."
+            }
+          ],
+          "description": "Roman Aosta, medieval castles and landmarks. Valle d'Aosta has no UNESCO World Heritage site of its own."
+        },
+        {
+          "id": "wine",
+          "icon": "Wine",
+          "name": "Wine Zones",
+          "features": [
+            {
+              "link": "https://www.cavemontblanc.com/",
+              "name": "Morgex et La Salle (Blanc de Morgex)",
+              "type": "zone",
+              "color": "#8b1e3f",
+              "coords": [
+                [
+                  45.7396,
+                  7.0823
+                ],
+                [
+                  45.7473,
+                  7.0787
+                ],
+                [
+                  45.7571,
+                  7.0647
+                ],
+                [
+                  45.7663,
+                  7.0441
+                ],
+                [
+                  45.7725,
+                  7.0224
+                ],
+                [
+                  45.774,
+                  7.0054
+                ],
+                [
+                  45.7704,
+                  6.9977
+                ],
+                [
+                  45.7627,
+                  7.0013
+                ],
+                [
+                  45.7529,
+                  7.0153
+                ],
+                [
+                  45.7437,
+                  7.0359
+                ],
+                [
+                  45.7375,
+                  7.0576
+                ],
+                [
+                  45.736,
+                  7.0746
+                ]
+              ],
+              "website": "https://www.cavemontblanc.com/",
+              "linkLabel": "Official site →",
+              "description": "Prié Blanc vines on low pergolas at up to 1,200 m, among the highest vineyards in Europe. Ungrafted, phylloxera never made it up here. Sharp, alpine whites."
+            },
+            {
+              "link": "https://www.lovevda.it/en/food-and-wine/wines",
+              "name": "Enfer d'Arvier",
+              "type": "zone",
+              "color": "#8b1e3f",
+              "coords": [
+                [
+                  45.6965,
+                  7.1871
+                ],
+                [
+                  45.7013,
+                  7.1849
+                ],
+                [
+                  45.7065,
+                  7.1769
+                ],
+                [
+                  45.7107,
+                  7.1651
+                ],
+                [
+                  45.7129,
+                  7.1527
+                ],
+                [
+                  45.7125,
+                  7.1431
+                ],
+                [
+                  45.7095,
+                  7.1389
+                ],
+                [
+                  45.7047,
+                  7.1411
+                ],
+                [
+                  45.6995,
+                  7.1491
+                ],
+                [
+                  45.6953,
+                  7.1609
+                ],
+                [
+                  45.6931,
+                  7.1733
+                ],
+                [
+                  45.6935,
+                  7.1829
+                ]
+              ],
+              "website": "https://www.lovevda.it/en/food-and-wine/wines",
+              "linkLabel": "Official site →",
+              "description": "\"Hell\" is the name for a sun-trap amphitheatre of Petit Rouge vines. One of the smallest named sub-zones in Italy."
+            },
+            {
+              "link": "https://www.lovevda.it/en/food-and-wine/wines",
+              "name": "Torrette",
+              "type": "zone",
+              "color": "#8b1e3f",
+              "coords": [
+                [
+                  45.7246,
+                  7.3291
+                ],
+                [
+                  45.7319,
+                  7.3222
+                ],
+                [
+                  45.74,
+                  7.3013
+                ],
+                [
+                  45.7468,
+                  7.2721
+                ],
+                [
+                  45.7504,
+                  7.2423
+                ],
+                [
+                  45.7499,
+                  7.2199
+                ],
+                [
+                  45.7454,
+                  7.2109
+                ],
+                [
+                  45.7381,
+                  7.2178
+                ],
+                [
+                  45.73,
+                  7.2387
+                ],
+                [
+                  45.7232,
+                  7.2679
+                ],
+                [
+                  45.7196,
+                  7.2977
+                ],
+                [
+                  45.7201,
+                  7.3201
+                ]
+              ],
+              "website": "https://www.lovevda.it/en/food-and-wine/wines",
+              "linkLabel": "Official site →",
+              "description": "The central-valley red around Aosta, mostly Petit Rouge. The everyday local bottle in Aosta's restaurants."
+            },
+            {
+              "link": "https://www.lovevda.it/en/food-and-wine/wines",
+              "name": "Chambave & Nus",
+              "type": "zone",
+              "color": "#8b1e3f",
+              "coords": [
+                [
+                  45.7269,
+                  7.5476
+                ],
+                [
+                  45.7351,
+                  7.5401
+                ],
+                [
+                  45.746,
+                  7.5165
+                ],
+                [
+                  45.7566,
+                  7.4831
+                ],
+                [
+                  45.7641,
+                  7.4489
+                ],
+                [
+                  45.7665,
+                  7.423
+                ],
+                [
+                  45.7631,
+                  7.4124
+                ],
+                [
+                  45.7549,
+                  7.4199
+                ],
+                [
+                  45.744,
+                  7.4435
+                ],
+                [
+                  45.7334,
+                  7.4769
+                ],
+                [
+                  45.7259,
+                  7.5111
+                ],
+                [
+                  45.7235,
+                  7.537
+                ]
+              ],
+              "website": "https://www.lovevda.it/en/food-and-wine/wines",
+              "linkLabel": "Official site →",
+              "description": "Moscato and passito from Chambave, Malvoisie and Vien de Nus from Nus. Sweet wines people drive up from Turin to buy."
+            },
+            {
+              "link": "https://www.donnasvini.it/",
+              "name": "Donnas",
+              "type": "zone",
+              "color": "#8b1e3f",
+              "coords": [
+                [
+                  45.6369,
+                  7.7958
+                ],
+                [
+                  45.6354,
+                  7.7874
+                ],
+                [
+                  45.6244,
+                  7.7744
+                ],
+                [
+                  45.6069,
+                  7.7602
+                ],
+                [
+                  45.5875,
+                  7.7486
+                ],
+                [
+                  45.5715,
+                  7.7427
+                ],
+                [
+                  45.5631,
+                  7.7442
+                ],
+                [
+                  45.5646,
+                  7.7526
+                ],
+                [
+                  45.5756,
+                  7.7656
+                ],
+                [
+                  45.5931,
+                  7.7798
+                ],
+                [
+                  45.6125,
+                  7.7914
+                ],
+                [
+                  45.6285,
+                  7.7973
+                ]
+              ],
+              "website": "https://www.donnasvini.it/",
+              "linkLabel": "Official site →",
+              "description": "Nebbiolo (Picotendro) on stone terraces at the Piemonte border. Closer in style to Carema and Barolo than to the rest of the valley."
+            },
+            {
+              "link": "https://lescretes.it/",
+              "name": "Les Crêtes & Institut Agricole, Aymavilles",
+              "type": "zone",
+              "color": "#8b1e3f",
+              "coords": [
+                [
+                  45.72,
+                  7.26
+                ],
+                [
+                  45.726,
+                  7.256
+                ],
+                [
+                  45.7304,
+                  7.245
+                ],
+                [
+                  45.732,
+                  7.23
+                ],
+                [
+                  45.7304,
+                  7.215
+                ],
+                [
+                  45.726,
+                  7.204
+                ],
+                [
+                  45.72,
+                  7.2
+                ],
+                [
+                  45.714,
+                  7.204
+                ],
+                [
+                  45.7096,
+                  7.215
+                ],
+                [
+                  45.708,
+                  7.23
+                ],
+                [
+                  45.7096,
+                  7.245
+                ],
+                [
+                  45.714,
+                  7.256
+                ]
+              ],
+              "website": "https://lescretes.it/",
+              "linkLabel": "Official site →",
+              "description": "Region's best-known private winery, near the agricultural institute that saved many native grapes (Fumin, Cornalin, Mayolet)."
+            }
+          ],
+          "description": "Valle d'Aosta DOC sub-zones and key producers."
+        },
+        {
+          "id": "transport",
+          "icon": "Plane",
+          "name": "Transport",
+          "features": [
+            {
+              "link": "https://www.trenitalia.com/",
+              "name": "Aosta railway station",
+              "type": "point",
+              "color": "#2563eb",
+              "emoji": "🚆",
+              "coords": [
+                45.735,
+                7.319
+              ],
+              "website": "https://www.trenitalia.com/",
+              "linkLabel": "Official site →",
+              "description": "Line to Ivrea and Turin, about 2 hours. Diesel stretches and repeated closures for electrification works mean buses often replace trains: check before relying on it."
+            },
+            {
+              "link": "https://www.autostrade.it/",
+              "name": "A5 Turin–Aosta motorway",
+              "type": "point",
+              "color": "#2563eb",
+              "emoji": "🚆",
+              "coords": [
+                45.69,
+                7.6
+              ],
+              "website": "https://www.autostrade.it/",
+              "linkLabel": "Official site →",
+              "description": "The valley's lifeline: Aosta to Turin in about 1h15. Tolls are steep for the distance; residents learn to budget for them."
+            },
+            {
+              "link": "https://www.atmb.com/telepeage-tarifs/les-tarifs-au-tunnel-du-mont-blanc-pour-les-vehicules-legers/",
+              "name": "Mont Blanc Tunnel",
+              "type": "point",
+              "color": "#2563eb",
+              "emoji": "🚆",
+              "coords": [
+                45.827,
+                6.953
+              ],
+              "website": "https://www.atmb.com/telepeage-tarifs/les-tarifs-au-tunnel-du-mont-blanc-pour-les-vehicules-legers/",
+              "linkLabel": "Official site →",
+              "description": "11.6 km to Chamonix. Periodic multi-week closures for works; Geneva is about 1h45 from Courmayeur when it's open."
+            },
+            {
+              "link": "https://www.letunnel.com/",
+              "name": "Great St Bernard Tunnel & Pass",
+              "type": "point",
+              "color": "#2563eb",
+              "emoji": "🚆",
+              "coords": [
+                45.84,
+                7.175
+              ],
+              "website": "https://www.letunnel.com/",
+              "linkLabel": "Official site →",
+              "description": "Year-round tunnel to Martigny and the Swiss rail network. The pass road above it closes in winter."
+            },
+            {
+              "link": "https://www.pila.it/en/",
+              "name": "Aosta–Pila gondola",
+              "type": "point",
+              "color": "#2563eb",
+              "emoji": "🚆",
+              "coords": [
+                45.733,
+                7.315
+              ],
+              "website": "https://www.pila.it/en/",
+              "linkLabel": "Official site →",
+              "description": "Gondola from beside the station to Pila's slopes in about 18 minutes. Live in town, ski before lunch, no car needed."
+            },
+            {
+              "code": "TRN",
+              "name": "Turin Caselle Airport",
+              "type": "airport",
+              "coords": [
+                45.2008,
+                7.6497
+              ],
+              "website": "https://www.aeroportoditorino.it/en",
+              "description": "Nearest Italian airport, about 1h30 from Aosta by car. Limited US connections; most flights route via a European hub."
+            },
+            {
+              "code": "GVA",
+              "name": "Geneva Airport",
+              "type": "airport",
+              "coords": [
+                46.2381,
+                6.109
+              ],
+              "website": "https://www.gva.ch/en",
+              "description": "Often the better long-haul option: about 2 hours from Courmayeur via the Mont Blanc Tunnel, with many more international routes."
+            }
+          ],
+          "description": "Rail, motorway, tunnels, the Pila gondola and the nearest airports."
+        },
+        {
+          "id": "nature",
+          "icon": "Mountain",
+          "name": "Nature & Parks",
+          "features": [
+            {
+              "link": "https://www.pngp.it/en",
+              "name": "Gran Paradiso National Park",
+              "type": "zone",
+              "color": "#16a34a",
+              "coords": [
+                [
+                  45.67,
+                  7.07
+                ],
+                [
+                  45.63,
+                  7.25
+                ],
+                [
+                  45.62,
+                  7.33
+                ],
+                [
+                  45.58,
+                  7.45
+                ],
+                [
+                  45.52,
+                  7.48
+                ],
+                [
+                  45.47,
+                  7.42
+                ],
+                [
+                  45.46,
+                  7.27
+                ],
+                [
+                  45.47,
+                  7.13
+                ],
+                [
+                  45.52,
+                  7.05
+                ],
+                [
+                  45.6,
+                  7.02
+                ]
+              ],
+              "website": "https://www.pngp.it/en",
+              "linkLabel": "Official site →",
+              "description": "Italy's first national park (1922), shared with Piemonte. Ibex, chamois and marmots seen from the trail; Cogne and Valsavarenche are the gateways."
+            },
+            {
+              "link": "https://www.montavic.it/",
+              "name": "Mont Avic Natural Park",
+              "type": "zone",
+              "color": "#16a34a",
+              "coords": [
+                [
+                  45.655,
+                  7.63
+                ],
+                [
+                  45.67,
+                  7.6233
+                ],
+                [
+                  45.681,
+                  7.605
+                ],
+                [
+                  45.685,
+                  7.58
+                ],
+                [
+                  45.681,
+                  7.555
+                ],
+                [
+                  45.67,
+                  7.5367
+                ],
+                [
+                  45.655,
+                  7.53
+                ],
+                [
+                  45.64,
+                  7.5367
+                ],
+                [
+                  45.629,
+                  7.555
+                ],
+                [
+                  45.625,
+                  7.58
+                ],
+                [
+                  45.629,
+                  7.605
+                ],
+                [
+                  45.64,
+                  7.6233
+                ]
+              ],
+              "website": "https://www.montavic.it/",
+              "linkLabel": "Official site →",
+              "description": "Quieter regional park of lakes and mountain pine above Champdepraz. Good walking without the summer crowds."
+            },
+            {
+              "link": "https://www.lovevda.it/en/out-and-about/great-mountains/mont-blanc",
+              "name": "Mont Blanc / Monte Bianco",
+              "type": "zone",
+              "color": "#16a34a",
+              "coords": [
+                [
+                  45.89,
+                  6.93
+                ],
+                [
+                  45.85,
+                  7.02
+                ],
+                [
+                  45.79,
+                  7.0
+                ],
+                [
+                  45.76,
+                  6.93
+                ],
+                [
+                  45.78,
+                  6.84
+                ],
+                [
+                  45.83,
+                  6.82
+                ]
+              ],
+              "website": "https://www.lovevda.it/en/out-and-about/great-mountains/mont-blanc",
+              "linkLabel": "Official site →",
+              "description": "Western Europe's highest peak (4,806 m). Val Ferret and Val Veny below it are summer valleys for walkers, not just climbers."
+            },
+            {
+              "link": "https://www.lovevda.it/en/out-and-about/great-mountains/monte-rosa",
+              "name": "Monte Rosa",
+              "type": "zone",
+              "color": "#16a34a",
+              "coords": [
+                [
+                  45.96,
+                  7.8
+                ],
+                [
+                  45.93,
+                  7.93
+                ],
+                [
+                  45.87,
+                  7.92
+                ],
+                [
+                  45.85,
+                  7.85
+                ],
+                [
+                  45.88,
+                  7.78
+                ]
+              ],
+              "website": "https://www.lovevda.it/en/out-and-about/great-mountains/monte-rosa",
+              "linkLabel": "Official site →",
+              "description": "Massif closing the Ayas and Gressoney valleys, home of the Walser communities and their German dialect."
+            },
+            {
+              "link": "https://www.lovevda.it/en/out-and-about/great-mountains/matterhorn",
+              "name": "Matterhorn / Cervino",
+              "type": "zone",
+              "color": "#16a34a",
+              "coords": [
+                [
+                  46.0,
+                  7.6
+                ],
+                [
+                  45.99,
+                  7.71
+                ],
+                [
+                  45.95,
+                  7.72
+                ],
+                [
+                  45.93,
+                  7.64
+                ],
+                [
+                  45.95,
+                  7.58
+                ]
+              ],
+              "website": "https://www.lovevda.it/en/out-and-about/great-mountains/matterhorn",
+              "linkLabel": "Official site →",
+              "description": "The Italian face, seen from Breuil-Cervinia and Valtournenche."
+            },
+            {
+              "link": "https://www.lovevda.it/en/database/7/nature/cogne/lillaz-waterfalls/1233",
+              "name": "Lillaz Waterfalls, Cogne",
+              "type": "point",
+              "color": "#16a34a",
+              "emoji": "🏔️",
+              "coords": [
+                45.594,
+                7.388
+              ],
+              "website": "https://www.lovevda.it/en/database/7/nature/cogne/lillaz-waterfalls/1233",
+              "linkLabel": "Official site →",
+              "description": "Three-tier falls an easy walk from Cogne. The kind of outing that stays open to you at any age."
+            }
+          ],
+          "description": "National and regional parks and the four great peaks."
+        },
+        {
+          "id": "ski",
+          "icon": "MountainSnow",
+          "name": "Ski Resorts",
+          "features": [
+            {
+              "link": "https://www.courmayeurmontblanc.it/en",
+              "name": "Courmayeur",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.7967,
+                6.969
+              ],
+              "website": "https://www.courmayeurmontblanc.it/en",
+              "linkLabel": "Official site →",
+              "description": "Upscale, lively, and the most real town of the resorts, with shops and restaurants open year round. Mont Blanc Tunnel to Chamonix next door. Prices to match."
+            },
+            {
+              "link": "https://www.cervinia.it/en",
+              "name": "Breuil-Cervinia",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.934,
+                7.63
+              ],
+              "website": "https://www.cervinia.it/en",
+              "linkLabel": "Official site →",
+              "description": "High, snow-sure, and linked to Zermatt across the border; skiing runs from October to May on the glacier. Very quiet out of season: a winter base, not a full-time home."
+            },
+            {
+              "link": "https://www.cervinia.it/en",
+              "name": "Valtournenche",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.877,
+                7.624
+              ],
+              "website": "https://www.cervinia.it/en",
+              "linkLabel": "Official site →",
+              "description": "Village below Cervinia, on the same lift system. Cheaper to live in and still a working community year round."
+            },
+            {
+              "link": "https://www.monterosaski.com/en",
+              "name": "Monterosa Ski (Champoluc · Gressoney · Alagna)",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.83,
+                7.727
+              ],
+              "website": "https://www.monterosaski.com/en",
+              "linkLabel": "Official site →",
+              "description": "Three valleys linked by lifts, plus famous off-piste on the Alagna side. Champoluc and Gressoney are pleasant all-season villages with Walser character."
+            },
+            {
+              "link": "https://www.lathuile.it/en",
+              "name": "La Thuile",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.713,
+                6.952
+              ],
+              "website": "https://www.lathuile.it/en",
+              "linkLabel": "Official site →",
+              "description": "Linked to La Rosière in France (Espace San Bernardo). Uncrowded, good snow, but a small village with little outside winter and summer."
+            },
+            {
+              "link": "https://www.pila.it/en/",
+              "name": "Pila",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.711,
+                7.311
+              ],
+              "website": "https://www.pila.it/en/",
+              "linkLabel": "Official site →",
+              "description": "Gondola straight up from Aosta: the only resort where you can live in a city with hospitals and a train station and still ski daily. Best fit for full-time residents."
+            },
+            {
+              "link": "https://www.cogneturismo.it/en/",
+              "name": "Cogne (cross-country)",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.608,
+                7.356
+              ],
+              "website": "https://www.cogneturismo.it/en/",
+              "linkLabel": "Official site →",
+              "description": "Around 80 km of groomed cross-country trails in Gran Paradiso, plus small downhill lifts. Gentle, scenic, and kind to older knees."
+            },
+            {
+              "link": "https://www.lovevda.it/en/database/3/tourist-resorts/aosta-valley/torgnon/426",
+              "name": "Torgnon",
+              "type": "point",
+              "color": "#0ea5e9",
+              "emoji": "⛷️",
+              "coords": [
+                45.805,
+                7.57
+              ],
+              "website": "https://www.lovevda.it/en/database/3/tourist-resorts/aosta-valley/torgnon/426",
+              "linkLabel": "Official site →",
+              "description": "Small family resort with sunny slopes and low prices, 30 minutes from Aosta. Quiet, local, unpretentious."
+            }
+          ],
+          "description": "The best of the valley's ski areas, and how livable each is year round."
+        }
+      ],
+      "externalMapUrl": "https://maps.google.com/?q=Valle%20D'Aosta+Italy"
+    },
+    "tabs": [
+      {
+        "id": "geography",
+        "title": "Geography",
+        "content": "Valle d'Aosta is Italy's smallest and least populous region, a completely mountainous enclave tucked into the northwest corner of the country. It is defined by the central valley of the Dora Baltea river, from which numerous lateral valleys branch off like the ribs of a leaf, leading to the highest massifs in Europe: Mont Blanc (4,810m), the Matterhorn (Cervino), Monte Rosa, and Gran Paradiso. The terrain is characterized by dramatic elevation shifts, ranging from the valley floor at roughly 300m to the thin air of the glaciers.\n\nThe region shares international borders with France to the west and Switzerland to the north, with the Piedmont region bordering it to the south and east. Its unique geography creates distinct microclimates; while the peaks are arctic, the central valley around Aosta is surprisingly dry and shielded, allowing for the cultivation of grapes and even walnuts in a Mediterranean-like rain shadow."
+      },
+      {
+        "id": "access",
+        "title": "Getting There",
+        "content": "Access to this alpine stronghold is primarily through the A5 Autostrada, known as the 'Autostrada della Valle d'Aosta,' which connects Turin to the Mont Blanc Tunnel. From Turin, the drive to Aosta takes roughly one hour. International travelers typically fly into Turin (TRN) or the Milan airports (MXP/LIN). Milan Malpensa is about a 90-minute drive from the regional capital, offering the best global connectivity.\n\nFrom France, the Mont Blanc Tunnel provides a year-round link to Chamonix, while the Great St Bernard Tunnel connects the region to Martigny, Switzerland. In the summer months, the historic Great St Bernard Pass offers a scenic, winding alternative to the tunnel, tracing the steps of Napoleon and medieval pilgrims."
+      },
+      {
+        "id": "transport",
+        "title": "Local Transport",
+        "content": "Within the region, the primary artery is the railway line connecting Ivrea to Aosta, though currently, travelers often utilize integrated bus services (SAVDA/Arriva) for the final legs into the lateral valleys. A car is almost a necessity if you plan to live outside the Aosta town center, as public transport to smaller hamlets like Cogne or Courmayeur, while reliable, follows a mountain schedule that may feel restrictive for daily errands.\n\nFor local commuters, the regional government has invested heavily in the 'Aosta in Bici' electric bike-sharing scheme and improved cycling paths along the river. Parking in the historic centers of hill towns is strictly regulated (ZTL zones), so many residents rely on peripheral parking lots connected by small shuttle buses or short uphill walks."
+      }
+    ]
+  },
+  "region": {
+    "date": "November 2026",
+    "hero": {
+      "credit": "Photo: Valle d'Aosta © CaesarTheDay",
+      "bannerImage": "/images/valle-daosta/hero-alpine-roof.jpg",
+      "ambientAudio": ""
+    },
+    "slug": "valle-daosta",
+    "intro": {
+      "byline": "— Cesare",
+      "headline": "Bentornati, to the High Altitudes of the Heart",
+      "portrait": "/images/shared/cesare-boat.jpg",
+      "signature": "/images/shared/cesare-signature.png",
+      "paragraphs": [
+        "Driving north through the Ivrea gateway, the world suddenly narrows and then explodes upward. I remember the first time I saw the 'King', Mont Blanc, draped in its eternal white mantle; it demands a different kind of breathing, a slower, deeper rhythm that stays with you. This isn't just a region; it’s a fortress of nature, where the air tastes of snow and pine, and the granite walls have protected a fierce, independent spirit for centuries.",
+        "In the mornings here, the sound isn't traffic—it's the distant clink of cowbells from the high pastures and the rush of the Dora Baltea river fueled by glacial melt. The scent is equally distinctive: a mix of drying hay, damp stone, and the sharp, inviting aroma of Fontina cheese maturing in former military bunkers. You feel the grit of the mountains in every hand-carved wooden balcony and every Roman archway in Aosta.",
+        "The Valdostani are like their mountains—reserved at first, perhaps a bit rugged, but possessing a warmth that, once found, is as enduring as the rock itself. There is a deep respect for the 'bilinguismo' here; French and Italian dance together in conversation, reflecting a culture that has always been a crossroads between the Mediterranean and the North. It is a place for those who find peace in the vertical, who prefer a hiking boot to a loafer.",
+        "For the retiree, the appeal is crystalline. The healthcare in Aosta is surprisingly robust for such a small population, and the pace of life follows the seasons, not the clock. While the cost of heating an old stone home is a reality to be faced, the quality of life—the purity of the water, the safety of the streets, and the sheer majesty of your morning view—offers a return on investment that few places on earth can match.",
+        "We shall explore the hidden side-valleys, the 'heroic' vineyards clinging to cliffs, and the stone villages where time has seemingly frozen. Join me as we climb into the clouds to discover if your next chapter belongs among the peaks."
+      ]
+    },
+    "title": "Valle d'Aosta: The Alpine Roof of Europe",
+    "tagline": "A sanctuary of granite peaks, ancient stone, and vertical vineyards where Italy meets the sky.",
+    "issueNumber": 19
+  },
+  "_status": "draft",
+  "closing": {
+    "header": "Until Next Time from Valle d'Aosta",
+    "message": "The peaks are calling, and they have much to tell those who listen. I hope this guide helps you decide if your next chapter belongs in the crisp air of the Valle. A presto!",
+    "shareUrl": "https://italy.caesartheday.com/valle-daosta",
+    "subtitle": "Share this newsletter with fellow Italy dreamers",
+    "socialMessages": {
+      "bluesky": "New research out on Valle d'Aosta: Living at the roof of Europe. #ItalyRelocation",
+      "threads": "Why I'm trading the beach for the 'Rome of the Alps'. 🏔️🍷",
+      "facebook": "Discover the hidden side of the Italian Alps. From Roman ruins to heroic wines, is Valle d'Aosta your retirement dream?",
+      "whatsapp": "Check out this guide to relocating to Valle d'Aosta - might be time to move to the mountains!",
+      "pinterest": {
+        "title": "Retiring in Valle d'Aosta, Italy",
+        "description": "Explore the best alpine towns, mountain food, and stone villages for a new life in Italy."
+      }
+    }
+  },
+  "recipes": {
+    "cards": [
+      {
+        "id": "fonduta-alla-valdostana",
+        "mode": "Rustic",
+        "image": "/images/valle-daosta/fonduta-alla-valdostana.jpg",
+        "steps": [
+          "Soak the diced Fontina in milk for at least 4 hours (overnight is best).",
+          "In a double boiler, melt the butter and add the Fontina and milk mixture.",
+          "Stir constantly over low heat until the cheese is completely melted and smooth.",
+          "Remove from high heat and whisk in the egg yolks one by one.",
+          "Serve immediately in a warm bowl with bread cubes."
+        ],
+        "story": "This is the heart of the Valdostan winter. We gather around the pot, dipping crusty rye bread into a sea of melted Fontina.",
+        "title": "Fonduta alla Valdostana",
+        "ingredients": [
+          "400g Fontina DOP cheese (diced)",
+          "250ml whole milk",
+          "30g butter",
+          "4 egg yolks",
+          "Crusty bread for serving"
+        ],
+        "winePairing": "Blanc de Morgex et de la Salle DOC",
+        "pairWithWineProfile": "Blanc de Morgex et de la Salle DOC"
+      },
+      {
+        "id": "polenta-alla-valdostana",
+        "mode": "Refined",
+        "image": "/images/valle-daosta/polenta-alla-valdostana.jpg",
+        "steps": [
+          "Bring salted water to a boil and slowly whisk in the cornmeal.",
+          "Cook for 45-60 minutes, stirring frequently, until thick and smooth.",
+          "Stir in the butter until fully incorporated.",
+          "Layer the polenta in a baking dish with slices of Fontina.",
+          "Bake at 200°C for 10 minutes until the cheese forms a golden crust."
+        ],
+        "story": "An elevated take on the staple, enriched with butter and Fontina until it becomes a decadent, silky masterpiece.",
+        "title": "Polenta alla Valdostana",
+        "whyRefined": "The precision of the cheese-to-cornmeal ratio and the addition of alpine butter creates a texture akin to fine risotto.",
+        "ingredients": [
+          "500g yellow cornmeal (coarse)",
+          "2 liters water",
+          "300g Fontina DOP (thinly sliced)",
+          "100g Alpine butter",
+          "Salt to taste"
+        ],
+        "winePairing": "Torrette Superiore DOC",
+        "pairWithWineProfile": "Torrette Superiore DOC"
+      },
+      {
+        "id": "carbonnade-alla-valdostana",
+        "mode": "Rustic",
+        "image": "/images/valle-daosta/carbonnade-alla-valdostana.jpg",
+        "steps": [
+          "Marinate the beef in the wine with the spices overnight in the fridge.",
+          "Drain the meat (keep the wine), pat dry and dust lightly with flour.",
+          "Brown the meat in butter and oil in a heavy pot, in batches. Set aside.",
+          "Soften the onions and garlic in the same pot until golden.",
+          "Return the meat, pour over the marinade wine, cover and braise on the lowest heat for 2.5 to 3 hours.",
+          "The sauce should be dark and thick; adjust salt and serve over polenta."
+        ],
+        "story": "The winter stew of the valley: beef left to surrender slowly in red wine and onions until the sauce turns dark and glossy. This is what cooks while the snow piles up outside.",
+        "title": "Carbonnade alla Valdostana",
+        "ingredients": [
+          "1kg beef chuck or shoulder (cut in large cubes)",
+          "750ml red wine (Torrette or another dry alpine red)",
+          "2 large onions (thinly sliced)",
+          "2 cloves garlic",
+          "50g butter and 2 tbsp olive oil",
+          "2 tbsp flour",
+          "Bay leaf, juniper berries, cinnamon, cloves",
+          "Salt and black pepper"
+        ],
+        "winePairing": "Torrette DOC",
+        "pairWithWineProfile": "Torrette DOC"
+      },
+      {
+        "id": "trota-al-burro-nocciola",
+        "mode": "Refined",
+        "image": "/images/valle-daosta/trota-al-burro-nocciola.jpg",
+        "steps": [
+          "Pat the fillets dry, season, and dust the skin side lightly with flour.",
+          "Sear skin-side down in a hot pan with a little oil, 3-4 minutes, until crisp. Flip for 30 seconds and remove.",
+          "In the same pan, melt the butter and cook until it foams and smells nutty — hazelnut brown, not burnt.",
+          "Add lemon juice, zest, thyme and the toasted hazelnuts.",
+          "Spoon the brown butter over the fillets and finish with parsley."
+        ],
+        "story": "Trout from the valley's cold streams, treated the way the mountains deserve: crisp skin, nutty brown butter, and the hazelnuts that grow on the lower slopes.",
+        "title": "Alpine Trout with Brown Butter & Hazelnuts",
+        "whyRefined": "The technique is French in spirit — beurre noisette, precise timing, a plate that looks composed rather than piled — applied to the most humble fish in the valley.",
+        "ingredients": [
+          "4 trout fillets (skin on)",
+          "80g Alpine butter",
+          "60g hazelnuts (toasted and roughly chopped)",
+          "1 lemon (juice and zest)",
+          "Fresh thyme and flat-leaf parsley",
+          "Flour for dusting",
+          "Salt and white pepper"
+        ],
+        "winePairing": "Petite Arvine DOC",
+        "pairWithWineProfile": "Petite Arvine DOC"
+      }
+    ],
+    "modes": [
+      "Rustic",
+      "Refined"
+    ],
+    "header": {
+      "title": "Regional Recipes",
+      "subtitle": "Authentic flavours from Valle-daosta"
+    }
+  },
+  "_comment": "CAESAR THE DAY - Valle d'Aosta Newsletter",
+  "_version": "1.0",
+  "prosCons": {
+    "cons": [
+      {
+        "title": "Daily life",
+        "points": [
+          "Outside Aosta a car is not optional.",
+          "Side valleys go very quiet in May and November, when many shops and restaurants close.",
+          "Local social life can be reserved. It takes time to be invited in."
+        ]
+      },
+      {
+        "title": "Money",
+        "points": [
+          "Heating a stone house costs €200–330 a month in winter.",
+          "Resort-town property costs as much as Milan.",
+          "Groceries cost a little more, because much of the food comes up from the plains."
+        ]
+      },
+      {
+        "title": "Healthcare",
+        "points": [
+          "There is only one full hospital. Complex cases go to Turin.",
+          "Side-valley family doctors can be part-time or have full patient lists.",
+          "Snow can turn a 40-minute drive into 90 minutes."
+        ]
+      },
+      {
+        "title": "Getting around",
+        "points": [
+          "The train line is slow, and it gets closed for long upgrade works.",
+          "Aosta's small airport has no regular airline flights. You fly from Turin, Milan or Geneva.",
+          "Tunnel and pass closures sometimes cut you off from France and Switzerland."
+        ]
+      },
+      {
+        "title": "Culture & language",
+        "points": [
+          "Paperwork and schools can involve both languages.",
+          "Fewer cultural events than in a big city: no opera, and few international films.",
+          "Tourist weeks bring crowds and traffic to the resorts."
+        ]
+      }
+    ],
+    "pros": [
+      {
+        "title": "Daily life",
+        "points": [
+          "Some of the cleanest air and tap water in Europe.",
+          "Very low crime, and small towns where people know each other.",
+          "Aosta is walkable, with Roman streets, markets and cafés."
+        ]
+      },
+      {
+        "title": "Money",
+        "points": [
+          "The central and lower valley costs less than its reputation suggests.",
+          "Regional schemes and fuel discounts help residents.",
+          "Well-run public services for the taxes you pay."
+        ]
+      },
+      {
+        "title": "Healthcare",
+        "points": [
+          "A good regional health service with short waits by Italian standards.",
+          "Helicopter rescue covers the whole region, day and night.",
+          "One well-equipped main hospital, simple to navigate."
+        ]
+      },
+      {
+        "title": "Getting around",
+        "points": [
+          "Geneva, Chamonix and Turin are all about 1–1.5 hours away.",
+          "The A5 motorway is excellent and well maintained.",
+          "There are great walking and skiing routes from your door."
+        ]
+      },
+      {
+        "title": "Culture & language",
+        "points": [
+          "Italian and French are both official, which is a gift if you speak some French.",
+          "Real traditions such as Sant'Orso, the Bataille des Reines and alpage summers.",
+          "Fontina, alpine wines and mountain food."
+        ]
+      }
+    ],
+    "intro": {
+      "lead": "Living at the top of the world is a privilege that requires both a sturdy heart and a sturdy pair of boots.",
+      "headline": "The Alpine Reality",
+      "tradeoff": "You trade the convenience of the flatlands for unparalleled air quality and natural beauty."
+    },
+    "finalTake": {
+      "text": "Valle d'Aosta is for the active retiree who views a mountain peak not as an obstacle, but as an invitation. It rewards those who speak (or are willing to learn) both Italian and a bit of French.",
+      "headline": "The Bottom Line",
+      "conclusion": "If your soul needs the vertical to feel alive, there is no more beautiful place to grow old."
+    }
+  },
+  "healthcare": {
+    "intro": {
+      "lead": "Valle d'Aosta offers high-quality healthcare, consistently ranking well in Italian national surveys. The small population allows for relatively efficient service, and the regional 'Azienda USL Valle d'Aosta' coordinates a network of local clinics in the side valleys to ensure access even in remote areas.",
+      "headline": "Healthcare & Infrastructure"
+    },
+    "parks": [
+      {
+        "link": "",
+        "name": "Parco Nazionale Gran Paradiso",
+        "coords": [
+          45.5186,
+          7.3325
+        ],
+        "mapUrl": "https://www.google.com/maps/search/Parco%20Nazionale%20Gran%20Paradiso%20Italy/@45.5186,7.3325,13z",
+        "description": "Italy's first national park, home to the protected Alpine Ibex."
+      },
+      {
+        "link": "",
+        "name": "Parco Naturale Mont Avic",
+        "coords": [
+          45.6766,
+          7.5872
+        ],
+        "mapUrl": "https://www.google.com/maps/search/Parco%20Naturale%20Mont%20Avic%20Italy/@45.6766,7.5872,13z",
+        "description": "A wilder, less-traveled park known for its high-altitude lakes and pine forests."
+      }
+    ],
+    "closing": "",
+    "airports": [
+      {
+        "code": "TRN",
+        "link": "",
+        "name": "Torino-Caselle Airport",
+        "coords": [
+          45.2008,
+          7.6496
+        ],
+        "mapUrl": "https://www.google.com/maps/search/Torino-Caselle%20Airport%20Italy/@45.2008,7.6496,13z",
+        "description": "The primary gateway for the region, reachable in 70 minutes by car."
+      },
+      {
+        "code": "MXP",
+        "link": "",
+        "name": "Milan Malpensa",
+        "coords": [
+          45.6301,
+          8.723
+        ],
+        "mapUrl": "https://www.google.com/maps/search/Milan%20Malpensa%20Italy/@45.6301,8.723,13z",
+        "description": "Major international hub with direct flights to North America and Asia."
+      }
+    ],
+    "highways": [
+      {
+        "link": "",
+        "name": "A5 Autostrada della Valle d'Aosta",
+        "description": "A stunning engineering feat connecting Turin, Aosta, and the Mont Blanc Tunnel to France."
+      }
+    ],
+    "railways": [
+      {
+        "link": "",
+        "name": "Torino-Ivrea-Aosta Line",
+        "description": "The main rail connection linking the mountains to the high-speed network in Turin."
+      }
+    ],
+    "hospitals": [
+      {
+        "link": "",
+        "name": "Ospedale Regionale Umberto Parini",
+        "type": "regional",
+        "mapLink": "",
+        "location": "Aosta",
+        "description": "The main hub for the region, offering comprehensive emergency, surgical, and specialized services."
+      },
+      {
+        "link": "",
+        "name": "Ospedale Beauregard",
+        "type": "specialized",
+        "mapLink": "",
+        "location": "Aosta",
+        "description": "Focuses primarily on obstetrics, pediatrics, and geriatric rehabilitation."
+      }
+    ],
+    "quickInfo": {
+      "transport": {
+        "link": "#",
+        "title": "Transport Info",
+        "description": "Regional transport information."
+      },
+      "healthcare": {
+        "link": "#",
+        "title": "Register for Healthcare",
+        "description": "Enroll in the SSN at your local ASL office."
+      },
+      "emergencyNumbers": [
+        "118 – Medical Emergency",
+        "112 – Police",
+        "115 – Fire"
+      ]
+    },
+    "travelTimes": [
+      {
+        "to": [
+          {
+            "time": "35 min by car",
+            "destination": "Courmayeur"
+          },
+          {
+            "time": "1 hour 10 min by car",
+            "destination": "Turin"
+          },
+          {
+            "time": "55 min by car",
+            "destination": "Cervinia"
+          }
+        ],
+        "from": "Aosta",
+        "nearestAirport": "Turin Caselle (TRN) - 115km"
+      }
+    ]
+  },
+  "highlights": {
+    "food": {
+      "cards": [
+        {
+          "id": "fontina-dop",
+          "image": "/images/valle-daosta/hl-fontina.jpg",
+          "links": [],
+          "title": "Fontina DOP",
+          "subtitle": "King of Cheeses",
+          "description": "A sweet, nutty, and creamy cow's milk cheese that is the soul of the region. It must be made from the milk of Valdostan cows grazing in high pastures."
+        },
+        {
+          "id": "seupa-la-vapelenentse",
+          "image": "/images/valle-daosta/hl-seupa.jpg",
+          "links": [],
+          "title": "Seupa à la Vapelenentse",
+          "subtitle": "Primo Piatto",
+          "description": "A dense, comforting soup made with layers of stale white bread, Fontina cheese, cabbage, and meat broth, baked until golden and bubbly."
+        },
+        {
+          "id": "carbonada",
+          "image": "/images/valle-daosta/carbonnade-alla-valdostana.jpg",
+          "links": [],
+          "title": "Carbonada",
+          "subtitle": "Secondo Piatto",
+          "description": "A rich beef stew marinated in red wine (usually Torrette) and slow-cooked with onions and lard, typically served over a mound of yellow polenta."
+        },
+        {
+          "id": "tegole-valdostane",
+          "image": "/images/valle-daosta/hl-tegole.jpg",
+          "links": [],
+          "title": "Tegole Valdostane",
+          "subtitle": "Dolce",
+          "description": "Thin, crispy hazelnut and almond cookies shaped like the slate roof tiles (tegole) found on traditional mountain houses."
+        }
+      ],
+      "intro": "Mountain cuisine here is designed for endurance—hearty, warming, and deeply reliant on high-quality dairy and rye.",
+      "title": "FOOD — Regional Cuisine",
+      "backgroundImage": ""
+    },
+    "wine": {
+      "cards": [
+        {
+          "id": "blanc-de-morgex-et-de-la-salle",
+          "image": "/images/valle-daosta/hl-morgex-wine.jpg",
+          "links": [],
+          "title": "Blanc de Morgex et de la Salle",
+          "subtitle": "Prié Blanc - DOC White",
+          "description": "The highest vineyards in Europe produce this bone-dry, crystalline white. It tastes of alpine herbs and green apples, perfect for an aperitivo with local cheese."
+        },
+        {
+          "id": "torrette",
+          "image": "/images/valle-daosta/hl-torrette.jpg",
+          "links": [],
+          "title": "Torrette",
+          "subtitle": "Petit Rouge blend - DOC Red",
+          "description": "The most widely produced red in the region. It is medium-bodied, floral (violets), and incredibly versatile with roasted meats or Fontina."
+        },
+        {
+          "id": "enfer-d-arvier",
+          "image": "/images/valle-daosta/hl-enfer.jpg",
+          "links": [],
+          "title": "Enfer d'Arvier",
+          "subtitle": "Petit Rouge - DOC Red",
+          "description": "Named 'Hell' because of the intense sun in its natural amphitheater vineyard. A robust, ruby-red wine with notes of dried fruit and mountain spice."
+        },
+        {
+          "id": "fumin",
+          "image": "/images/valle-daosta/hl-fumin.jpg",
+          "links": [],
+          "title": "Fumin",
+          "subtitle": "Fumin - DOC Red",
+          "description": "An ancient, native grape producing deeply colored, tannic wines that age beautifully. Expect notes of tobacco, leather, and dark berries."
+        }
+      ],
+      "intro": "Valdostan wine is a feat of 'heroic viticulture,' grown on impossibly steep terraces where every grape is harvested by hand.",
+      "title": "WINE — Regional Wines",
+      "backgroundImage": ""
+    },
+    "culture": {
+      "cards": [
+        {
+          "id": "fiera-di-sant-orso",
+          "image": "/images/valle-daosta/hl-sant-orso.jpg",
+          "links": [],
+          "title": "Fiera di Sant'Orso",
+          "subtitle": "Annual Festival",
+          "description": "Held every January 30-31 in Aosta since the year 1000, this massive fair celebrates traditional woodcraft, lace, and stone work."
+        },
+        {
+          "id": "forte-di-bard",
+          "image": "/images/valle-daosta/bard.jpg",
+          "links": [],
+          "title": "Forte di Bard",
+          "subtitle": "Cultural Complex",
+          "description": "An imposing 19th-century fortress that now houses the Museum of the Alps and world-class temporary art exhibitions."
+        },
+        {
+          "id": "great-st-bernard-pass",
+          "image": "/images/valle-daosta/hl-st-bernard.jpg",
+          "links": [],
+          "title": "Great St Bernard Pass",
+          "subtitle": "Historic Site",
+          "description": "A legendary pass featuring a 1,000-year-old hospice and the famous St Bernard dogs, serving as a gateway for pilgrims on the Via Francigena."
+        }
+      ],
+      "intro": "The culture is a stubborn blend of Roman legacy and Franco-Provençal alpine traditions.",
+      "title": "CULTURE — Regional Heritage",
+      "backgroundImage": ""
+    }
+  },
+  "costOfLiving": {
+    "intro": {
+      "lead": "Valle d'Aosta is mid-to-high cost for Italy, with real estate in luxury hubs like Courmayeur rivaling Milan. However, the central valley offers excellent value for the quality of infrastructure provided.",
+      "headline": "Cost of Living",
+      "whyItWorks": "The region offers high salaries and stable infrastructure, making it a 'safe' investment. You get Northern European efficiency with Italian food and culture.",
+      "realityCheck": "Heating costs in stone houses can be significant in winter (€200-€300/month). Bureaucracy is handled by the autonomous regional government, which can be faster than Rome but still requires patience."
+    },
+    "notes": {
+      "links": {},
+      "sources": [
+        "Numbeo",
+        "ISTAT",
+        "Local expat communities"
+      ],
+      "reference": "Estimates based on 2026 data for a retired couple."
+    },
+    "lifestyles": [
+      "Modest",
+      "Average",
+      "High-End"
+    ],
+    "townPresets": [
+      {
+        "id": "aosta-capital",
+        "label": "Aosta (Capital)",
+        "modest": {
+          "rent": 650,
+          "dining": 200,
+          "groceries": 350,
+          "transport": 60,
+          "utilities": 180
+        },
+        "normal": {
+          "rent": 900,
+          "dining": 350,
+          "groceries": 450,
+          "transport": 100,
+          "utilities": 220
+        },
+        "highEnd": {
+          "rent": 1400,
+          "dining": 600,
+          "groceries": 600,
+          "transport": 150,
+          "utilities": 300
+        }
+      },
+      {
+        "id": "morgex",
+        "label": "Morgex",
+        "modest": {
+          "rent": 600,
+          "dining": 180,
+          "groceries": 350,
+          "transport": 80,
+          "utilities": 190
+        },
+        "normal": {
+          "rent": 850,
+          "dining": 300,
+          "groceries": 450,
+          "transport": 120,
+          "utilities": 230
+        },
+        "highEnd": {
+          "rent": 1300,
+          "dining": 500,
+          "groceries": 600,
+          "transport": 180,
+          "utilities": 300
+        }
+      }
+    ]
+  },
+  "generatedTheme": {
+    "muted": {
+      "h": 210,
+      "l": 90,
+      "s": 15
+    },
+    "accent": {
+      "h": 32,
+      "l": 52,
+      "s": 80
+    },
+    "primary": {
+      "h": 210,
+      "l": 28,
+      "s": 50
+    },
+    "gradients": {
+      "hero": "linear-gradient(135deg, hsl(210, 50%, 28%) 0%, hsl(155, 35%, 38%) 100%)",
+      "warm": "linear-gradient(135deg, hsl(32, 80%, 52%) 0%, hsl(15, 75%, 55%) 100%)"
+    },
+    "secondary": {
+      "h": 155,
+      "l": 38,
+      "s": 35
+    },
+    "background": {
+      "h": 210,
+      "l": 98,
+      "s": 25
+    },
+    "foreground": {
+      "h": 215,
+      "l": 14,
+      "s": 35
+    },
+    "themeReasoning": "The palette reflects Valle d'Aosta's towering alpine identity. The deep slate blue primary and spruce green secondary echo the dramatic glaciated peaks and dense pine forests of Mont Blanc and Gran Paradiso. The warm amber accent draws from glowing alpenglow sunsets, weathered larch timber, and rich local culinary heritage like Fontina DOP cheese, balanced against clean glacial mist neutrals.",
+    "suggestedSections": [
+      "hero",
+      "editorialIntro",
+      "climate",
+      "townsFeatured",
+      "highlights",
+      "recipes",
+      "map",
+      "prosCons",
+      "closing"
+    ],
+    "seasonalBackgrounds": {
+      "autumn": "Golden larch forests setting the Val Ferret ablaze in amber hues beneath dramatic snow-capped massifs.",
+      "spring": "Alpine meadows in the Gran Paradiso valleys blooming with wild crocuses and gentians against melting snowfields.",
+      "summer": "Crisp turquoise waters of high-altitude glacial lakes surrounded by emerald slopes and jagged granite peaks.",
+      "winter": "Powder snow blanketing historic stone-and-timber chalets in Courmayeur under a crisp alpenglow twilight."
+    }
+  }
+}

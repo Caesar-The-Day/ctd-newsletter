@@ -79,7 +79,7 @@ export default function AostaSunFinder() {
             <text x="470" y="250" fontSize="11" fill="hsl(var(--muted-foreground))">NORTH · adret</text>
             <text x="268" y="250" fontSize="11" fill="hsl(var(--muted-foreground))">Dora Baltea</text>
             {/* town */}
-            <motion.g animate={{ x: town.x, y: town.y }} transition={{ type: 'spring', stiffness: 120, damping: 16 }}>
+            <motion.g initial={{ x: town.x, y: town.y }} animate={{ x: town.x, y: town.y }} transition={{ type: 'spring', stiffness: 120, damping: 16 }}>
               <motion.circle r="16" animate={{ fill: lit ? 'hsl(var(--primary) / 0.35)' : 'hsl(var(--foreground) / 0.2)', scale: lit ? [1, 1.25, 1] : 1 }} transition={{ repeat: lit ? Infinity : 0, duration: 2 }} />
               <path d="M-7 4 L-7 -3 L0 -9 L7 -3 L7 4Z" fill={lit ? 'hsl(var(--primary))' : 'hsl(var(--foreground) / 0.6)'} />
             </motion.g>

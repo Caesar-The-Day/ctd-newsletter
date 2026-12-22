@@ -22,6 +22,13 @@
 - [ ] After publish: test crawler pages on a Vercel preview; add news.caesartheday.com to the Vercel project for the 301
 
 ## Current
+- [x] Fix all reviewed Valle d'Aosta issues except the wine quiz
+  - [x] Replace dead map links and stale duplicate wine URLs
+  - [x] Add all four seasonal photos and localize the hero
+  - [x] Fix SVG animation warnings and region-name capitalization
+  - [x] Correct region social metadata in the browser head
+  - [x] Add static backups, credits, feature flags and draft registry entries
+  - [x] Verify the guide in the browser and keep it unpublished
 - [x] Correct Friuli tax, healthcare, and Trieste rent copy
 - [x] Make the regional title the hero H1
 - [x] Standardize canonical and social URLs on italy.caesartheday.com

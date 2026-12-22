@@ -29,10 +29,20 @@
       "colorScheme": "custom",
       "slug": "lombardia",
       "displayName": "Lombardia"
+    },
+    "valle-daosta": {
+      "status": "draft",
+      "locked": false,
+      "createdDate": "2026-11-12",
+      "version": "0.1",
+      "colorScheme": "ai-generated",
+      "slug": "valle-daosta",
+      "displayName": "Valle d'Aosta",
+      "issueNumber": 19
     }
   },
   "metadata": {
-    "lastUpdated": "2025-12-18",
-    "version": "1.0.1"
+    "lastUpdated": "2026-12-22",
+    "version": "1.0.2"
   }
 }

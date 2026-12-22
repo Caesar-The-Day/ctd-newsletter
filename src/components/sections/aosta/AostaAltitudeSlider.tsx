@@ -54,8 +54,8 @@ export default function AostaAltitudeSlider() {
               {/* forest band */}
               {Array.from({ length: 9 }).map((_, k) => { const x = 250 + k * 22; const y = 270 - k * 9; return <path key={k} d={`M${x} ${y} l6 -14 l6 14z`} fill="hsl(var(--foreground) / 0.3)" />; })}
               {/* snow cover */}
-              <motion.rect x="0" width="700" clipPath="url(#vdaMtn)" fill="hsl(var(--background))" animate={{ y: 0, height: snowLineY }} transition={{ type: 'spring', stiffness: 60, damping: 18 }} />
-              <motion.line x1="0" x2="700" stroke="hsl(var(--muted-foreground) / 0.4)" strokeDasharray="4 6" animate={{ y1: snowLineY, y2: snowLineY }} />
+              <motion.rect x="0" width="700" clipPath="url(#vdaMtn)" fill="hsl(var(--background))" initial={{ y: 0, height: snowLineY }} animate={{ y: 0, height: snowLineY }} transition={{ type: 'spring', stiffness: 60, damping: 18 }} />
+              <motion.line x1="0" x2="700" stroke="hsl(var(--muted-foreground) / 0.4)" strokeDasharray="4 6" initial={{ y1: snowLineY, y2: snowLineY }} animate={{ y1: snowLineY, y2: snowLineY }} />
               {/* road */}
               <path d={altitudeStops.map((a, k) => `${k ? 'L' : 'M'}${xFor(a.altitude)} ${yFor(a.altitude)}`).join(' ')} stroke="hsl(var(--foreground) / 0.35)" strokeWidth="2.5" strokeDasharray="6 5" fill="none" />
               {altitudeStops.map((a, k) => (
@@ -64,7 +64,7 @@ export default function AostaAltitudeSlider() {
                   <text x={xFor(a.altitude) - 10} y={yFor(a.altitude) + 4} textAnchor="end" fontSize="11" fill="hsl(var(--muted-foreground))">{a.altitude} m</text>
                 </g>
               ))}
-              <motion.g animate={{ x: xFor(s.altitude), y: yFor(s.altitude) }} transition={{ type: 'spring', stiffness: 90, damping: 14 }}>
+              <motion.g initial={{ x: xFor(s.altitude), y: yFor(s.altitude) }} animate={{ x: xFor(s.altitude), y: yFor(s.altitude) }} transition={{ type: 'spring', stiffness: 90, damping: 14 }}>
                 <motion.circle r="18" fill="hsl(var(--primary) / 0.25)" animate={{ scale: [1, 1.3, 1] }} transition={{ repeat: Infinity, duration: 2 }} />
                 <circle r="9" fill="hsl(var(--primary))" />
               </motion.g>

@@ -1,0 +1,433 @@
+{
+  "intro": {
+    "ctaText": "Trace the mercury through the mountains →",
+    "tagline": "Where the sun plays hide-and-seek with the granite giants.",
+    "headline": "Climate Snapshot: Life Between the Peaks",
+    "hoverQuote": "Winter is not a season here, it is a lifestyle of stone and fire.",
+    "paragraphs": [
+      "To live in Valle d'Aosta is to live by the sun's shadow. In the narrow side valleys, the 'adret' (sunny slope) is where you build your home, while the 'envers' (shaded slope) is left to the larch forests and snow. The central valley around Aosta enjoys a surprisingly mild, dry microclimate—it's often sunny here while Turin is shrouded in fog.",
+      "Spring arrives late, heralded by the roar of meltwater and the sudden explosion of wildflowers in the high pastures. Summer is a brief, glorious affair; the air remains crisp even in August, providing a sanctuary for those fleeing the oppressive heat of the Italian plains. By October, the larches turn a fiery gold, and the first scent of woodsmoke fills the air.",
+      "Practically speaking, elevation is everything. A difference of 500 meters in altitude can mean the difference between a light dusting of snow and a meter-deep drift. For retirees, choosing a home in the central valley offers easier winters, while the high villages cater to those who truly embrace the white season."
+    ]
+  },
+  "months": [
+    {
+      "aosta": {
+        "tempLow": -3,
+        "rainfall": 45,
+        "sunHours": 3,
+        "tempHigh": 5
+      },
+      "cogne": {
+        "tempLow": -9,
+        "rainfall": 55,
+        "sunHours": 2,
+        "tempHigh": 0
+      },
+      "index": 0,
+      "month": "January",
+      "donnas": {
+        "tempLow": -1,
+        "rainfall": 50,
+        "sunHours": 3,
+        "tempHigh": 7
+      },
+      "season": "winter",
+      "tooltip": "Crisp air and heavy snow.",
+      "visualCue": "Blue shadows on white snow.",
+      "courmayeur": {
+        "tempLow": -8,
+        "rainfall": 70,
+        "sunHours": 2,
+        "tempHigh": 1
+      },
+      "culturalEvent": "Fiera di Sant'Orso (Aosta) - A 1,000-year-old woodcarving fair.",
+      "culturalEventUrl": "https://www.lasaintours.it/"
+    },
+    {
+      "aosta": {
+        "tempLow": -2,
+        "rainfall": 40,
+        "sunHours": 4,
+        "tempHigh": 7
+      },
+      "cogne": {
+        "tempLow": -8,
+        "rainfall": 50,
+        "sunHours": 3,
+        "tempHigh": 2
+      },
+      "index": 1,
+      "month": "February",
+      "donnas": {
+        "tempLow": 0,
+        "rainfall": 45,
+        "sunHours": 4,
+        "tempHigh": 9
+      },
+      "season": "winter",
+      "tooltip": "Peak skiing and carnival spirits.",
+      "visualCue": "Colorful masks against glaciers.",
+      "courmayeur": {
+        "tempLow": -7,
+        "rainfall": 65,
+        "sunHours": 3,
+        "tempHigh": 3
+      },
+      "culturalEvent": "Carnaval de la Coumba Freida.",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 2,
+        "rainfall": 55,
+        "sunHours": 5,
+        "tempHigh": 12
+      },
+      "cogne": {
+        "tempLow": -5,
+        "rainfall": 60,
+        "sunHours": 4,
+        "tempHigh": 5
+      },
+      "index": 2,
+      "month": "March",
+      "donnas": {
+        "tempLow": 4,
+        "rainfall": 65,
+        "sunHours": 5,
+        "tempHigh": 14
+      },
+      "season": "spring",
+      "tooltip": "Thawing rivers and longer days.",
+      "visualCue": "Crocusses piercing the snow.",
+      "courmayeur": {
+        "tempLow": -4,
+        "rainfall": 75,
+        "sunHours": 4,
+        "tempHigh": 6
+      },
+      "culturalEvent": "Spring ski races in Cervinia.",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 6,
+        "rainfall": 70,
+        "sunHours": 6,
+        "tempHigh": 16
+      },
+      "cogne": {
+        "tempLow": 0,
+        "rainfall": 75,
+        "sunHours": 5,
+        "tempHigh": 9
+      },
+      "index": 3,
+      "month": "April",
+      "donnas": {
+        "tempLow": 7,
+        "rainfall": 80,
+        "sunHours": 6,
+        "tempHigh": 17
+      },
+      "season": "spring",
+      "tooltip": "Emerald valleys emerge.",
+      "visualCue": "Vibrant green valley floors.",
+      "courmayeur": {
+        "tempLow": 1,
+        "rainfall": 85,
+        "sunHours": 5,
+        "tempHigh": 10
+      },
+      "culturalEvent": "Batailles de Reines (Cow battles) start.",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 10,
+        "rainfall": 85,
+        "sunHours": 7,
+        "tempHigh": 21
+      },
+      "cogne": {
+        "tempLow": 4,
+        "rainfall": 90,
+        "sunHours": 6,
+        "tempHigh": 13
+      },
+      "index": 4,
+      "month": "May",
+      "donnas": {
+        "tempLow": 11,
+        "rainfall": 90,
+        "sunHours": 7,
+        "tempHigh": 22
+      },
+      "season": "spring",
+      "tooltip": "Wildflowers in high pastures.",
+      "visualCue": "Alpine rose blooms.",
+      "courmayeur": {
+        "tempLow": 5,
+        "rainfall": 95,
+        "sunHours": 6,
+        "tempHigh": 14
+      },
+      "culturalEvent": "Festival des Peuples Minoritaires.",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 13,
+        "rainfall": 80,
+        "sunHours": 8,
+        "tempHigh": 25
+      },
+      "cogne": {
+        "tempLow": 7,
+        "rainfall": 85,
+        "sunHours": 7,
+        "tempHigh": 17
+      },
+      "index": 5,
+      "month": "June",
+      "donnas": {
+        "tempLow": 14,
+        "rainfall": 80,
+        "sunHours": 8,
+        "tempHigh": 26
+      },
+      "season": "summer",
+      "tooltip": "Perfect hiking weather.",
+      "visualCue": "Glaciers gleaming in sun.",
+      "courmayeur": {
+        "tempLow": 8,
+        "rainfall": 90,
+        "sunHours": 7,
+        "tempHigh": 18
+      },
+      "culturalEvent": "Festa di San Giovanni bonfires.",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 15,
+        "rainfall": 65,
+        "sunHours": 9,
+        "tempHigh": 28
+      },
+      "cogne": {
+        "tempLow": 9,
+        "rainfall": 70,
+        "sunHours": 8,
+        "tempHigh": 20
+      },
+      "index": 6,
+      "month": "July",
+      "donnas": {
+        "tempLow": 16,
+        "rainfall": 60,
+        "sunHours": 9,
+        "tempHigh": 29
+      },
+      "season": "summer",
+      "tooltip": "Cool mountain breeze.",
+      "visualCue": "High altitude picnics.",
+      "courmayeur": {
+        "tempLow": 10,
+        "rainfall": 75,
+        "sunHours": 8,
+        "tempHigh": 21
+      },
+      "culturalEvent": "Aosta Classica music festival.",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 15,
+        "rainfall": 75,
+        "sunHours": 8,
+        "tempHigh": 27
+      },
+      "cogne": {
+        "tempLow": 9,
+        "rainfall": 80,
+        "sunHours": 7,
+        "tempHigh": 19
+      },
+      "index": 7,
+      "month": "August",
+      "donnas": {
+        "tempLow": 16,
+        "rainfall": 70,
+        "sunHours": 8,
+        "tempHigh": 28
+      },
+      "season": "summer",
+      "tooltip": "Starry nights, warm days.",
+      "visualCue": "Shooting stars over peaks.",
+      "courmayeur": {
+        "tempLow": 10,
+        "rainfall": 85,
+        "sunHours": 7,
+        "tempHigh": 20
+      },
+      "culturalEvent": "Festa delle Guide Alpine (Alpine Guides Festival).",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 11,
+        "rainfall": 70,
+        "sunHours": 6,
+        "tempHigh": 22
+      },
+      "cogne": {
+        "tempLow": 5,
+        "rainfall": 75,
+        "sunHours": 5,
+        "tempHigh": 14
+      },
+      "index": 8,
+      "month": "September",
+      "donnas": {
+        "tempLow": 12,
+        "rainfall": 75,
+        "sunHours": 6,
+        "tempHigh": 23
+      },
+      "season": "autumn",
+      "tooltip": "Golden light and harvest.",
+      "visualCue": "Cowbells and floral crowns.",
+      "courmayeur": {
+        "tempLow": 6,
+        "rainfall": 80,
+        "sunHours": 5,
+        "tempHigh": 15
+      },
+      "culturalEvent": "Désarpa (Descent of cattle from pastures).",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 7,
+        "rainfall": 90,
+        "sunHours": 4,
+        "tempHigh": 16
+      },
+      "cogne": {
+        "tempLow": 1,
+        "rainfall": 100,
+        "sunHours": 3,
+        "tempHigh": 9
+      },
+      "index": 9,
+      "month": "October",
+      "donnas": {
+        "tempLow": 8,
+        "rainfall": 95,
+        "sunHours": 4,
+        "tempHigh": 17
+      },
+      "season": "autumn",
+      "tooltip": "Larch forests turn gold.",
+      "visualCue": "Orange needles on trails.",
+      "courmayeur": {
+        "tempLow": 2,
+        "rainfall": 110,
+        "sunHours": 3,
+        "tempHigh": 10
+      },
+      "culturalEvent": "Marché au Fort (Gastronomy at Bard).",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": 2,
+        "rainfall": 85,
+        "sunHours": 3,
+        "tempHigh": 10
+      },
+      "cogne": {
+        "tempLow": -4,
+        "rainfall": 90,
+        "sunHours": 2,
+        "tempHigh": 4
+      },
+      "index": 10,
+      "month": "November",
+      "donnas": {
+        "tempLow": 3,
+        "rainfall": 90,
+        "sunHours": 3,
+        "tempHigh": 11
+      },
+      "season": "autumn",
+      "tooltip": "Mist and first frost.",
+      "visualCue": "Stone roofs capped in white.",
+      "courmayeur": {
+        "tempLow": -3,
+        "rainfall": 100,
+        "sunHours": 2,
+        "tempHigh": 5
+      },
+      "culturalEvent": "Torgnon Wine and Cheese fair.",
+      "culturalEventUrl": ""
+    },
+    {
+      "aosta": {
+        "tempLow": -2,
+        "rainfall": 60,
+        "sunHours": 2,
+        "tempHigh": 6
+      },
+      "cogne": {
+        "tempLow": -8,
+        "rainfall": 70,
+        "sunHours": 2,
+        "tempHigh": 1
+      },
+      "index": 11,
+      "month": "December",
+      "donnas": {
+        "tempLow": 0,
+        "rainfall": 65,
+        "sunHours": 2,
+        "tempHigh": 7
+      },
+      "season": "winter",
+      "tooltip": "Magical Alpine Christmas.",
+      "visualCue": "Fairy lights on Roman ruins.",
+      "courmayeur": {
+        "tempLow": -7,
+        "rainfall": 80,
+        "sunHours": 2,
+        "tempHigh": 2
+      },
+      "culturalEvent": "Marché Vert Noël (Aosta Christmas Market).",
+      "culturalEventUrl": ""
+    }
+  ],
+  "regions": {
+    "aosta": {
+      "name": "Aosta",
+      "type": "urban",
+      "palette": "urban"
+    },
+    "cogne": {
+      "name": "Cogne",
+      "type": "mountain",
+      "palette": "alpine"
+    },
+    "donnas": {
+      "name": "Donnas",
+      "type": "vineyard",
+      "palette": "vineyard"
+    },
+    "courmayeur": {
+      "name": "Courmayeur",
+      "type": "alpine",
+      "palette": "alpine"
+    }
+  }
+}
